@@ -8,9 +8,9 @@
     "win_fallback": "https://github.com/dennicLiu/alphadesk-app/releases/download/v1.0.23/AlphaDesk-v1.0.23-win.zip"
   },
   "stats": {
-    "github": 244,
+    "github": 245,
     "win": 164,
-    "mac": 80,
-    "updated": "2026-12-21"
+    "mac": 81,
+    "updated": "2026-12-22"
   }
 }
